@@ -1,0 +1,161 @@
+# ==========================================
+# 🔹 General
+# ==========================================
+*.class
+*.log
+*.pyc
+*.swp
+*.tmp
+*.temp
+*.lock
+.DS_Store
+Thumbs.db
+
+# ==========================================
+# 🔐 Environment & Secret Files
+# ==========================================
+.env
+.env.*
+*.env
+.env.local
+.env.development
+.env.production
+.env.staging
+
+# Secret Dart files (if you create them)
+lib/secrets.dart
+lib/config.dart
+lib/constants.dart
+
+# Dart define files
+dart_define.json
+dart_defines.json
+
+# ==========================================
+# 🔥 Firebase
+# ==========================================
+
+# Firebase CLI cache
+.firebase/
+.firebase/hosting.*
+
+# Firebase service account keys (VERY IMPORTANT)
+service-account.json
+firebase-adminsdk.json
+*firebase-adminsdk*.json
+
+# Firebase debug logs
+firebase-debug.log
+firestore-debug.log
+ui-debug.log
+
+# Optional: ignore generated firebase options
+# (ONLY ignore if you regenerate per environment)
+lib/firebase_options.dart
+
+# ==========================================
+# 🔐 Firebase App Config Files
+# ==========================================
+
+# ⚠️ IMPORTANT:
+# If this is a PUBLIC repo → IGNORE these
+# If this is a PRIVATE repo → you can keep them tracked
+
+google-services.json
+GoogleService-Info.plist
+firebase_app_id_file.json
+
+# ==========================================
+# 🔑 Android Signing
+# ==========================================
+*.jks
+*.keystore
+android/key.properties
+android/app/*.jks
+android/app/*.keystore
+
+# ==========================================
+# 🔐 Certificates
+# ==========================================
+*.p12
+*.pem
+*.cer
+*.crt
+*.der
+*.key
+*.mobileprovision
+
+# ==========================================
+# 🔹 Flutter / Dart
+# ==========================================
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+build/
+coverage/
+
+**/doc/api/
+**/ios/Flutter/.last_build_id
+
+# ==========================================
+# 🔹 Android
+# ==========================================
+**/android/.gradle/
+**/android/captures/
+**/android/local.properties
+android/app/debug
+android/app/profile
+android/app/release
+
+# ==========================================
+# 🔹 iOS
+# ==========================================
+**/ios/Flutter/App.framework
+**/ios/Flutter/Flutter.framework
+**/ios/Pods/
+**/ios/.symlinks/
+**/ios/Runner.xcworkspace/
+**/ios/build/
+ios/DerivedData/
+
+# ==========================================
+# 🔹 Web
+# ==========================================
+build/web/
+
+# ==========================================
+# 🔹 macOS
+# ==========================================
+macos/Pods/
+macos/build/
+
+# ==========================================
+# 🔹 Windows
+# ==========================================
+windows/build/
+
+# ==========================================
+# 🔹 Linux
+# ==========================================
+linux/build/
+
+# ==========================================
+# 🔹 IDE
+# ==========================================
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Uncomment if you don't want VS Code settings shared
+#.vscode/
+
+# ==========================================
+# 🔹 CI/CD
+# ==========================================
+fastlane/.env
+fastlane/report.xml
+codemagic.yaml
